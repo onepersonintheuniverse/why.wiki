@@ -6,6 +6,36 @@ It's in a very early verson, so don't expect much as of yet :P
 
 I was so preoccupied with wheter I could that I didn't stop to consider wheter I should and started making this in C
 
-Currently `"..."` pushes a string, `#...#` pushes a number, `p` prints a number and `P` prints a string and `+-*/` do what you'd expect them to
+WHY is stack based because why not ¯\\\_(ツ)\_/¯
 
-NOTE: the order of operations is for a stack that looks like [...] x y: y op x
+Here's the current dictionary:
+
+|Symbol|Meaning|
+|---|---|
+|`P`|Print string|
+|`p`|Print number|
+|`g`|Get number|
+|`#n#`|Push number n to the stack|
+|`"s"`|Push string s to the stack|
+|`<, =, >`|Push
+|`+, -, *, /`|Arithmetic operations
+|`(...)`|For loop (run as many as the top of the stack)|
+|`[...]`|While loop (while (pop(&st))|
+|`^`|Swap top 2 of stack|
+|`;`|Move top 3rd to top|
+|`&, \|, !`|Logical operators|
+
+The stack holds 4096 integers\* by default.
+
+If given no arguments, it will go into REPL mode, and you will see the following prompt
+```
+kwhy>
+```
+Here, `kwhy` stands for (K)ıvanç's Dialect of (WHY).
+
+If given one argument, the argument is taken to be a path and the program runs that file.
+
+If given two arguments, the first arguments is a path and the second the stack size in integers.
+***
+
+\*integers: `long long`s
