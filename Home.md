@@ -10,6 +10,8 @@ WHY is stack based because why not ¯\\\_(ツ)\_/¯
 
 Here's the current dictionary:
 
+(Note: if the stack is ... x y z then functions are applied like f(z, y, x, ...) because it's easier to implement)
+
 |Symbol|Meaning|
 |---|---|
 |`P`|Print string|
@@ -17,8 +19,8 @@ Here's the current dictionary:
 |`g`|Get number|
 |`#n#`|Push number n to the stack|
 |`"s"`|Push string s to the stack|
-|`<, =, >`|Push
-|`+, -, *, /`|Arithmetic operations
+|`<, =, >`|Comparison|
+|`+, -, *, /`|Arithmetic operations|
 |`(...)`|For loop (run as many as the top of the stack)|
 |`[...]`|While loop (while (pop(&st))|
 |`^`|Swap top 2 of stack|
