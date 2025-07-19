@@ -20,7 +20,7 @@ Here's the current dictionary:
 |`#n#`|Push number n to the stack|
 |`"s"`|Push string s to the stack|
 |`<, =, >`|Comparison|
-|`+, -, *, /`|Arithmetic operations|
+|`+, -, *, /, %`|Arithmetic operations|
 |`(...)`|For loop (run as many as the top of the stack)|
 |`[...]`|While loop (while (pop(&st))|
 |`^`|Swap top 2 of stack|
@@ -31,6 +31,7 @@ Here's the current dictionary:
 |`Q`|Run subroutine with number `pop()` (0-indexed)|
 |`?`|Get number of `char`s on stack|
 |`:x:`|Push double x to stack|
+|`~`|Arbitrary stack shuffle|
 
 The stack holds 4096 integers\* by default.
 
