@@ -26,6 +26,11 @@ Here's the current dictionary:
 |`^`|Swap top 2 of stack|
 |`;`|Move top 3rd to top|
 |`&, \|, !`|Logical operators|
+|`F`|Float mode|
+|`S...s`|New subroutine running `...`|
+|`Q`|Run subroutine with number `pop()`|
+|`?`|Get number of `char`s on stack|
+|`:x:`|Push double x to stack|
 
 The stack holds 4096 integers\* by default.
 
