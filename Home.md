@@ -28,7 +28,7 @@ Here's the current dictionary:
 |`&, \|, !`|Logical operators|
 |`F`|Float mode|
 |`S...s`|New subroutine running `...`|
-|`Q`|Run subroutine with number `pop()`|
+|`Q`|Run subroutine with number `pop()` (0-indexed)|
 |`?`|Get number of `char`s on stack|
 |`:x:`|Push double x to stack|
 
