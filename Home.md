@@ -19,6 +19,7 @@ Here's the current dictionary:
 |`g`|Get number|
 |`#n#`|Push number n to the stack|
 |`"s"`|Push string s to the stack|
+|`'`|Convert integer on top to char|
 |`<, =, >`|Comparison|
 |`+, -, *, /, %`|Arithmetic operations|
 |`(...)`|For loop (run as many as the top of the stack)|
@@ -26,12 +27,16 @@ Here's the current dictionary:
 |`^`|Swap top 2 of stack|
 |`;`|Move top 3rd to top|
 |`&, \|, !`|Logical operators|
-|`F`|Float mode|
+|`F`|Float mode toggle|
 |`S...s`|New subroutine running `...`|
 |`Q`|Run subroutine with number `pop()` (0-indexed)|
 |`?`|Get number of `char`s on stack|
+|`n`|Get number of `long long`s on stack|
 |`:x:`|Push double x to stack|
 |`~`|Arbitrary stack shuffle|
+|`q`|Discard top|
+|`$`|Dupe top|
+
 
 The stack holds 4096 integers\* by default.
 
